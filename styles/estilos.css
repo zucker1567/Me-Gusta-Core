@@ -1,0 +1,147 @@
+body {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+/*parte 1*/
+.arriba {
+    border: 1px solid black;
+    padding: 10px;
+}
+
+.parte1{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.dentro{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.boton{
+    width: 70px;
+    height: 25px;
+}
+
+
+.primero{
+    border: 1px solid black;
+    padding: 10px;
+}
+
+
+.primero-arriba{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+.primero-dentro{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+
+.segundo{
+    border: 1px solid black;
+    padding: 10px;
+}
+
+
+.segundo-arriba{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+.segundo-dentro{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+
+.tercero{
+    border: 1px solid black;
+    padding: 10px;
+}
+
+
+.tercero-arriba{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+.tercero-dentro{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+/*parte 2*/
+
+.segundaparte{
+    height: 700px;
+    border: 1px solid black;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+header{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(31, 29, 29);
+    color: white;
+}
+
+.medio {
+    display: flex;
+    height: 510px;
+    padding: 10px;
+    border: 1px solid black;
+    gap: 10px;
+}
+
+.perfil{
+    border: 1px solid black;
+    position: relative;
+    top: 45px;
+    height: 260px;
+    padding: 2px;
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.subtitulo{
+    height: 30px;
+    
+    margin: 0 0 5px;
+}
+
+.medio-primero{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+}
+
+.imagen{
+    width: 150px;
+    border-radius: 50%;
+    border: 1px solid black;
+}
+
